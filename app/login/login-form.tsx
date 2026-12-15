@@ -61,7 +61,7 @@ export function LoginForm() {
       <button
         type="submit"
         disabled={pending}
-        className="h-11 rounded-lg bg-zinc-900 font-medium text-white transition-colors hover:bg-zinc-700 disabled:cursor-not-allowed disabled:opacity-60 dark:bg-zinc-100 dark:text-zinc-900 dark:hover:bg-zinc-300"
+        className="h-11 rounded-lg bg-[#2563eb] font-medium text-white transition-colors hover:bg-[#1d4ed8] disabled:cursor-not-allowed disabled:opacity-60"
       >
         {pending ? '登入中…' : '登入'}
       </button>
@@ -75,13 +75,13 @@ export function LoginForm() {
       <div className="flex flex-col gap-3">
         <button
           type="button"
-          className="h-11 rounded-lg border border-zinc-300 font-medium text-zinc-800 transition-colors hover:bg-zinc-50 dark:border-zinc-700 dark:text-zinc-200 dark:hover:bg-zinc-800"
+          className="h-11 rounded-lg bg-[#2563eb] font-medium text-white transition-colors hover:bg-[#1d4ed8]"
         >
           使用 Google 登入
         </button>
         <button
           type="button"
-          className="h-11 rounded-lg bg-[#06C755] font-medium text-white transition-colors hover:bg-[#05b34c]"
+          className="h-11 rounded-lg bg-[#2563eb] font-medium text-white transition-colors hover:bg-[#1d4ed8]"
         >
           使用 LINE 登入
         </button>
